@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "時間割",
+	"slug": "timetable",
+	"blockTypes": [ "core/table" ],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)"
+		},
+		"typography": {
+			"fontWeight": "700",
+			"fontSize": "var(--wp--preset--font-size--small)"
+		},
+		"border": {
+			"style": "none"
+		},
+		"css": "& tr > * { width: 40px; padding: 0.5em 0.25em !important; white-space: nowrap; } & tr > td:empty {background:#f2f2f2} & tr > *:first-child { font-weight: 400; white-space: nowrap; width: 4em; }"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "セパレート",
+	"slug": "separate",
+	"blockTypes": [ "core/table" ],
+	"styles": {
+		"color": {
+			"background": "transparent"
+		},
+		"border": {
+			"style": "none"
+		},
+		"css": "border-spacing:4px;border-collapse:separate !important; & tr > * {border:none !important;background:#fff;}"
+	}
+}

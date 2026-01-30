@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Fade Gradient",
+	"slug": "fade-gradient",
+	"blockTypes": [ "core/cover" ],
+	"styles": {
+		"css": "& p {text-shadow: 0 0 6px rgba(255, 255, 255, .5)} & > .wp-block-cover__image-background {border-radius: inherit;height: auto !important; mask-image:linear-gradient(to right, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.1) 40%, rgba(0, 0, 0, 0.75) 100%) }"
+	}
+}

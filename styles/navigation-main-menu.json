@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Main Menu",
+	"slug": "main-menu",
+	"blockTypes": [ "core/navigation" ],
+	"styles": {
+		"css": "--navigation-layout-justification-setting: stretch;& button.wp-block-navigation__responsive-container-open::before {content: \"Menu\";margin-right: 4px;font-size: 1rem;font-weight:bold;text-transform: uppercase;}& button.wp-block-navigation__responsive-container-close::before {content: \"Close\";margin-right: 4px;font-size: 1rem;font-weight: bold;text-transform: uppercase;}& .wp-block-navigation__responsive-container-close {display: flex}& .wp-block-navigation__responsive-container {padding: var(--wp--preset--spacing--50) !important;}& .wp-block-navigation__responsive-close {max-width: none !important;}& .wp-block-navigation__responsive-container-content {max-width: var(--wp--style--global--content-size);margin: 0 auto;}& .wp-block-navigation-submenu.wp-block-navigation__submenu-container {padding: var(--wp--preset--spacing--40) !important;padding-top: 0 !important;}& .wp-block-navigation-submenu.wp-block-navigation__submenu-container .wp-block-navigation-item {font-size: var(--wp--preset--font-size--regular) !important;}",
+		"typography": {
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"fontStyle": "normal",
+			"lineHeight": "2"
+		}
+	}
+}

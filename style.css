@@ -1,0 +1,50 @@
+/*
+Theme Name: kansai-wordpress-meetup-20260131
+Author: Toro_Unit
+Author URI: https://torounit.com
+Description: Sample Theme for Kansai WordPress Meetup
+Version: 2.0.4
+Text Domain: kansai-wordpress-meetup-20260131
+*/
+
+* {
+	text-underline-offset: 0.25em;
+}
+
+:root {
+	scroll-behavior: smooth;
+	scroll-padding-top: 5em;
+}
+
+.yoast-breadcrumbs {
+	font-size: 12px;
+
+	& span {
+		display: flex;
+		align-items: center;
+		gap: 0.5em;
+		flex-wrap: wrap;
+	}
+
+	& .material-symbols-outlined {
+		font-size: 20px
+	}
+}
+
+.contact-form-submission {
+	box-sizing: border-box;
+	border-color: var(--wp--preset--color--lightgray);
+}
+
+.contact-form-submission h4 {
+	font-weight: 700
+}
+
+.contact-form-submission .field-name {
+	font-weight: 700
+}
+
+.contact-form-submission .go-back-message .link {
+	font-weight: 500;
+	color: var(--wp--preset--color--primary);
+}
